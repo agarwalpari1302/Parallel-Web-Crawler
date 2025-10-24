@@ -1,0 +1,11 @@
+{
+  "startPages": [
+    "https://www.wikipedia.org",
+    "https://www.oracle.com/java/"
+  ],
+  "maxDepth": 3,
+  "timeoutSeconds": 10,
+  "popularWordCount": 15,
+  "profileOutputPath": "data/profile_report.txt",
+  "resultPath": "data/crawl_output.json"
+}
